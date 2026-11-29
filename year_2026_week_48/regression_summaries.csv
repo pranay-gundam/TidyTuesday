@@ -63,3 +63,11 @@ strong multicollinearity or other numerical problems."
 [1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
 2026-11-28_detrended,value_fred_TUVPCPIPCPPPT_detrended,-0.40044481757321576,0.12355534681477019,-0.918633766627204,0.1177441314807724,0.1000002000071184,2.5555612347712904,0.12355534681476982,"Notes:
 [1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-11-29,const,207.22212374410213,0.026189020591207153,26.228687581513782,388.2155599066905,0.10186742400905835,3.516062359498093,0.07022441264684225,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-11-29,value_fred_CCUSMA02IFM618N,-235.6961919691729,0.07022441264684313,-492.05654109615756,20.664157157811758,0.10186742400905835,3.516062359498093,0.07022441264684225,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-11-29_detrended,const,4.959980101699564e-13,0.9999999999996623,-2.3712567413393293,2.3712567413403214,0.3865263099787858,19.531914414989835,0.0001124794047965632,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-11-29_detrended,value_fred_CCUSMA02IFM618N_detrended,133.4938181844548,0.00011247940479656333,71.88890902128128,195.0987273476283,0.3865263099787858,19.531914414989835,0.0001124794047965632,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
