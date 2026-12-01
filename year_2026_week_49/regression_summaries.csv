@@ -1,0 +1,9 @@
+model_name,variable,value,pvalue,conf_int_lower,conf_int_upper,rsquared,fvalue,f_pvalue,notes
+2026-12-01,const,169.02552292895547,1.2648081203796959e-40,157.6521481389542,180.39889771895673,0.7839106723976779,246.68467579825648,2.586987206374105e-24,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-12-01,value_fred_USUKFXUKA,-40.075613182807004,2.5869872063740767e-24,-45.16721063642659,-34.98401572918742,0.7839106723976779,246.68467579825648,2.586987206374105e-24,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-12-01_detrended,const,4.871658632055187e-13,0.9999999999997231,-2.7910699677088995,2.791069967709874,0.2612013671893655,24.0413181346932,6.1573895112184924e-06,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-12-01_detrended,value_fred_USUKFXUKA_detrended,-21.522965856122138,6.157389511218557e-06,-30.282236581288238,-12.763695130956037,0.2612013671893655,24.0413181346932,6.1573895112184924e-06,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."

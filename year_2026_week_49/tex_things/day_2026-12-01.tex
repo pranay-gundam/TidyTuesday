@@ -1,0 +1,31 @@
+\section{Date: 2026-12-01}
+\noindent \textbf{Series ID: USUKFXUKA} 
+
+\noindent This series is titled U.S. / U.K. Foreign Exchange Rate in the United Kingdom and has a frequency of Annual. The units are U.S. Dollars to One British Pound and the seasonal adjustment is Not Seasonally Adjusted.The observation start date is 1791-01-01 and the observation end date is 2016-01-01.The popularity of this series is 27. \\ 
+
+\noindent \textbf{Series ID: INVDEF} 
+
+\noindent This series is titled Investment Deflator and has a frequency of Quarterly. The units are Index 2017=100 and the seasonal adjustment is Seasonally Adjusted.The observation start date is 1947-01-01 and the observation end date is 2025-10-01.The popularity of this series is 4. \\ 
+
+\subsection{Raw Regression}
+\noindent Regresses the two series against each other directly. A significant result here can come just as easily from both series sharing a long-run trend as from any real relationship.
+
+\input{tex_tables/regression_table_2026-12-01.tex}
+
+\begin{figure}
+\centering
+\includegraphics[scale = 0.9]{plots/plot_2026-12-01.png}
+\caption{Raw Regression Plot for 2026-12-01}
+\end{figure}
+\newpage
+\subsection{Detrended Regression}
+\noindent Regresses the residuals of each series after removing its own linear time trend, so a shared trend can no longer drive the result on its own. A relationship that stays significant here is better evidence of a genuine link between the two series.
+
+\input{tex_tables/regression_table_2026-12-01_detrended.tex}
+
+\begin{figure}
+\centering
+\includegraphics[scale = 0.9]{plots/plot_2026-12-01_detrended.png}
+\caption{Detrended Regression Plot for 2026-12-01}
+\end{figure}
+\newpage
