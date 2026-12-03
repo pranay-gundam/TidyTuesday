@@ -15,3 +15,15 @@ model_name,variable,value,pvalue,conf_int_lower,conf_int_upper,rsquared,fvalue,f
 [1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
 2026-12-02_detrended,value_fred_TSABSHNO_detrended,8.866117506415044e-06,0.5732465759686831,-2.2101477631829016e-05,3.983371264465911e-05,0.0013637130529963182,0.3181790462667217,0.5732465759686967,"Notes:
 [1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-12-03,const,309340.54776815895,0.7698233241826087,-1856226.3433261057,2474907.4388624234,1.3191354907404751e-05,0.00029021363627385483,0.9865617245459621,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 4.69e+03. This might indicate that there are
+strong multicollinearity or other numerical problems."
+2026-12-03,value_fred_WPU094401149,-170.5126024431902,0.9865617245458416,-20928.237272667473,20587.21206778109,1.3191354907404751e-05,0.00029021363627385483,0.9865617245459621,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 4.69e+03. This might indicate that there are
+strong multicollinearity or other numerical problems."
+2026-12-03_detrended,const,-8.731131799777359e-07,0.9999999999563602,-32732.34558961615,32732.34558786992,0.48564695198480823,20.772177757854394,0.00015451805743826346,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-12-03_detrended,value_fred_WPU094401149_detrended,71598.2376296531,0.00015451805743826305,39018.80709160236,104177.66816770384,0.48564695198480823,20.772177757854394,0.00015451805743826346,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
