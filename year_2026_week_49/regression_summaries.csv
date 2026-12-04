@@ -27,3 +27,15 @@ strong multicollinearity or other numerical problems."
 [1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
 2026-12-03_detrended,value_fred_WPU094401149_detrended,71598.2376296531,0.00015451805743826305,39018.80709160236,104177.66816770384,0.48564695198480823,20.772177757854394,0.00015451805743826346,"Notes:
 [1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-12-04,const,5089328.284654481,0.0032261699123796624,1915450.575760791,8263205.993548172,0.07824663186203473,1.6977780514130543,0.2073817633222888,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 5.27e+03. This might indicate that there are
+strong multicollinearity or other numerical problems."
+2026-12-04,value_fred_LNU07600002,-1755.8671748093238,0.20738176332228797,-4566.848086534112,1055.113736915464,0.07824663186203473,1.6977780514130543,0.2073817633222888,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 5.27e+03. This might indicate that there are
+strong multicollinearity or other numerical problems."
+2026-12-04_detrended,const,-7.916969479992986e-08,0.9999999999992719,-178725.8294034079,178725.82940324958,0.04804149544908243,1.0093191083312154,0.3270670437265917,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-12-04_detrended,value_fred_LNU07600002_detrended,-365.73882150854325,0.32706704372659123,-1125.1264322280967,393.6487892110102,0.04804149544908243,1.0093191083312154,0.3270670437265917,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
