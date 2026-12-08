@@ -1,0 +1,31 @@
+\section{Date: 2026-12-08}
+\noindent \textbf{Series ID: ONMLORSGPORIXOBSAM} 
+
+\noindent This series is titled Leading Indicators OECD: Reference series: Gross Domestic Product (GDP): Original series for OECD + Major Six NME and has a frequency of Monthly. The units are Index 2015=100 and the seasonal adjustment is Seasonally Adjusted.The observation start date is 1960-02-01 and the observation end date is 2021-11-01.The popularity of this series is 1. \\ 
+
+\noindent \textbf{Series ID: IPUDN2361L201000000} 
+
+\noindent This series is titled Hours Worked for Construction: Residential Building Construction (NAICS 2361) in the United States and has a frequency of Annual. The units are Percent Change from Year Ago and the seasonal adjustment is Not Seasonally Adjusted.The observation start date is 1988-01-01 and the observation end date is 2025-01-01.The popularity of this series is 3. \\ 
+
+\subsection{Raw Regression}
+\noindent Regresses the two series against each other directly. A significant result here can come just as easily from both series sharing a long-run trend as from any real relationship.
+
+\input{tex_tables/regression_table_2026-12-08.tex}
+
+\begin{figure}
+\centering
+\includegraphics[scale = 0.9]{plots/plot_2026-12-08.png}
+\caption{Raw Regression Plot for 2026-12-08}
+\end{figure}
+\newpage
+\subsection{Detrended Regression}
+\noindent Regresses the residuals of each series after removing its own linear time trend, so a shared trend can no longer drive the result on its own. A relationship that stays significant here is better evidence of a genuine link between the two series.
+
+\input{tex_tables/regression_table_2026-12-08_detrended.tex}
+
+\begin{figure}
+\centering
+\includegraphics[scale = 0.9]{plots/plot_2026-12-08_detrended.png}
+\caption{Detrended Regression Plot for 2026-12-08}
+\end{figure}
+\newpage
