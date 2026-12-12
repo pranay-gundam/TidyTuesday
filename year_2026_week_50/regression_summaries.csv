@@ -35,3 +35,11 @@ strong multicollinearity or other numerical problems."
 [1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
 2026-12-11_detrended,value_fred_CBLTCUSD_detrended,0.007867870155657816,0.4243811074612598,-0.011579347700197844,0.027315088011513475,0.005864238986875492,0.6429725945257394,0.424381107461252,"Notes:
 [1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-12-12,const,147.33930133805762,1.8805084404350963e-19,126.62297575509976,168.0556269210155,0.15099222982050953,9.070121607035455,0.004035634736988469,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-12-12,value_fred_DBKAC,-3.856062027767232,0.004035634736988392,-6.426523699234899,-1.285600356299565,0.15099222982050953,9.070121607035455,0.004035634736988469,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-12-12_detrended,const,-1.1519076533674282e-12,0.9999999999992424,-2.423328052379592,2.423328052377288,0.06132242222077655,3.331754808353566,0.07381290681507187,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-12-12_detrended,value_fred_DBKAC_detrended,0.7070487529641508,0.07381290681507204,-0.07060544391103651,1.4847029498393383,0.06132242222077655,3.331754808353566,0.07381290681507187,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
