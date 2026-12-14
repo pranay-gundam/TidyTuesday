@@ -1,0 +1,31 @@
+\section{Date: 2026-12-14}
+\noindent \textbf{Series ID: RTWVDHI684NMFRBDAL} 
+
+\noindent This series is titled Real Trade-Weighted Value of the dollar for Hawaii (DISCONTINUED) and has a frequency of Monthly. The units are Index Jan 1988=100 and the seasonal adjustment is Not Seasonally Adjusted.The observation start date is 1988-01-01 and the observation end date is 2023-06-01.The popularity of this series is 1. \\ 
+
+\noindent \textbf{Series ID: BNEMFT01KRQ460S} 
+
+\noindent This series is titled Business Tendency Surveys for Non-Manufacturing: Employment: Future Tendency: National Indicator for the Republic of Korea (DISCONTINUED) and has a frequency of Quarterly. The units are Net Percent and the seasonal adjustment is Seasonally Adjusted.The observation start date is 1993-01-01 and the observation end date is 2003-01-01.The popularity of this series is 1. \\ 
+
+\subsection{Raw Regression}
+\noindent Regresses the two series against each other directly. A significant result here can come just as easily from both series sharing a long-run trend as from any real relationship.
+
+\input{tex_tables/regression_table_2026-12-14.tex}
+
+\begin{figure}
+\centering
+\includegraphics[scale = 0.9]{plots/plot_2026-12-14.png}
+\caption{Raw Regression Plot for 2026-12-14}
+\end{figure}
+\newpage
+\subsection{Detrended Regression}
+\noindent Regresses the residuals of each series after removing its own linear time trend, so a shared trend can no longer drive the result on its own. A relationship that stays significant here is better evidence of a genuine link between the two series.
+
+\input{tex_tables/regression_table_2026-12-14_detrended.tex}
+
+\begin{figure}
+\centering
+\includegraphics[scale = 0.9]{plots/plot_2026-12-14_detrended.png}
+\caption{Detrended Regression Plot for 2026-12-14}
+\end{figure}
+\newpage
