@@ -15,3 +15,11 @@ model_name,variable,value,pvalue,conf_int_lower,conf_int_upper,rsquared,fvalue,f
 [1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
 2026-12-15_detrended,value_fred_MORTMRGN1W_detrended,1.3652785840434722,0.6986623010671451,-5.776353313556606,8.506910481643551,0.005243851973753877,0.15287335246994652,0.6986623010671391,"Notes:
 [1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-12-16,const,-61.22804595921417,0.00032845092521279943,-90.5444163296556,-31.911675588772738,0.9747158768528109,732.459716019944,1.2272484984005114e-16,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-12-16,value_fred_CIU1016000000000I,3.285819271110531,1.2272484984005114e-16,3.0317067764035572,3.5399317658175047,0.9747158768528109,732.459716019944,1.2272484984005114e-16,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-12-16_detrended,const,3.71775953814582e-12,0.9999999999985727,-4.293030605328724,4.29303060533616,0.24692247946124068,6.229806337078298,0.02192639942426969,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-12-16_detrended,value_fred_CIU1016000000000I_detrended,3.3587835564081896,0.021926399424269754,0.542223831645126,6.175343281171253,0.24692247946124068,6.229806337078298,0.02192639942426969,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
