@@ -1,0 +1,31 @@
+\section{Date: 2026-12-18}
+\noindent \textbf{Series ID: EDSMNQ} 
+
+\noindent This series is titled Weighted-Average Maturity for 2 to 30 Days, Moderate Risk, All Commercial Banks (DISCONTINUED) and has a frequency of Quarterly, 2nd Month's 1st Full Week. The units are Days and the seasonal adjustment is Not Seasonally Adjusted.The observation start date is 1997-04-01 and the observation end date is 2017-04-01.The popularity of this series is 1. \\ 
+
+\noindent \textbf{Series ID: RTWVDVT684NMFRBDAL} 
+
+\noindent This series is titled Real Trade-Weighted Value of the dollar for Vermont (DISCONTINUED) and has a frequency of Monthly. The units are Index Jan 1988=100 and the seasonal adjustment is Not Seasonally Adjusted.The observation start date is 1988-01-01 and the observation end date is 2023-06-01.The popularity of this series is 1. \\ 
+
+\subsection{Raw Regression}
+\noindent Regresses the two series against each other directly. A significant result here can come just as easily from both series sharing a long-run trend as from any real relationship.
+
+\input{tex_tables/regression_table_2026-12-18.tex}
+
+\begin{figure}
+\centering
+\includegraphics[scale = 0.9]{plots/plot_2026-12-18.png}
+\caption{Raw Regression Plot for 2026-12-18}
+\end{figure}
+\newpage
+\subsection{Detrended Regression}
+\noindent Regresses the residuals of each series after removing its own linear time trend, so a shared trend can no longer drive the result on its own. A relationship that stays significant here is better evidence of a genuine link between the two series.
+
+\input{tex_tables/regression_table_2026-12-18_detrended.tex}
+
+\begin{figure}
+\centering
+\includegraphics[scale = 0.9]{plots/plot_2026-12-18_detrended.png}
+\caption{Detrended Regression Plot for 2026-12-18}
+\end{figure}
+\newpage
