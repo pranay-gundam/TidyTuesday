@@ -1,0 +1,17 @@
+model_name,variable,value,pvalue,conf_int_lower,conf_int_upper,rsquared,fvalue,f_pvalue,notes
+2026-12-21,const,0.0,nan,0.0,0.0,nan,nan,nan,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 3.92e+07. This might indicate that there are
+strong multicollinearity or other numerical problems."
+2026-12-21,value_fred_EMISSCO2VHLCCBA,0.0,nan,0.0,0.0,nan,nan,nan,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 3.92e+07. This might indicate that there are
+strong multicollinearity or other numerical problems."
+2026-12-21_detrended,const,0.0,nan,0.0,0.0,nan,nan,nan,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 6.01e+05. This might indicate that there are
+strong multicollinearity or other numerical problems."
+2026-12-21_detrended,value_fred_EMISSCO2VHLCCBA_detrended,0.0,nan,0.0,0.0,nan,nan,nan,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 6.01e+05. This might indicate that there are
+strong multicollinearity or other numerical problems."
