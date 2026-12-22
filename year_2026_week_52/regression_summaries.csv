@@ -15,3 +15,11 @@ strong multicollinearity or other numerical problems."
 [1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
 [2] The condition number is large, 6.01e+05. This might indicate that there are
 strong multicollinearity or other numerical problems."
+2026-12-22,const,-1.5724677740420674,0.8698407239475869,-21.334796153486803,18.189860605402668,0.8484837177873716,111.99901494370924,1.2100605928231569e-09,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-12-22,value_fred_COPRCHPIBLEND,1.2139227026002208,1.2100605928231548e-09,0.9746513933089362,1.4531940118915054,0.8484837177873716,111.99901494370924,1.2100605928231569e-09,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-12-22_detrended,const,3.8441472227646045e-12,0.999999999998258,-3.627154648002354,3.627154648010042,0.036150363817725295,0.7501245518110847,0.39670814832623613,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-12-22_detrended,value_fred_COPRCHPIBLEND_detrended,-0.582797462235394,0.3967081483262347,-1.98644366710602,0.820848742635232,0.036150363817725295,0.7501245518110847,0.39670814832623613,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
