@@ -31,3 +31,19 @@ strong multicollinearity or other numerical problems."
 [1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
 2026-12-23_detrended,value_fred_PERIC_detrended,19.677051509591983,0.09568461815146288,-3.7956718583607305,43.1497748775447,0.13261387009760983,3.0577816620732285,0.09568461815146267,"Notes:
 [1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-12-25,const,19.578068084792598,7.27990316005963e-15,16.546041560555125,22.61009460903007,0.484707636405574,31.981959761314396,2.4162667228795635e-06,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 8.38e+05. This might indicate that there are
+strong multicollinearity or other numerical problems."
+2026-12-25,value_fred_ROWSLLA027N,-1.543476682477677e-05,2.4162667228795715e-06,-2.0981324017307415e-05,-9.888209632246126e-06,0.484707636405574,31.981959761314396,2.4162667228795635e-06,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 8.38e+05. This might indicate that there are
+strong multicollinearity or other numerical problems."
+2026-12-25_detrended,const,-6.708522626297508e-13,0.9999999999993678,-1.7083212966692132,1.7083212966678716,0.023405025060837747,0.81484225547859,0.37304349663991954,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 2.02e+05. This might indicate that there are
+strong multicollinearity or other numerical problems."
+2026-12-25_detrended,value_fred_ROWSLLA027N_detrended,-3.760449863858614e-06,0.3730434966399191,-1.2226464024717952e-05,4.705564297000723e-06,0.023405025060837747,0.81484225547859,0.37304349663991954,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 2.02e+05. This might indicate that there are
+strong multicollinearity or other numerical problems."
