@@ -7,3 +7,19 @@ model_name,variable,value,pvalue,conf_int_lower,conf_int_upper,rsquared,fvalue,f
 [1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
 2026-12-28_detrended,value_fred_CUUSA000SAM1_detrended,-0.09699574010196754,0.48446936175508604,-0.3722769794496636,0.1782854992457285,0.007109944281460945,0.4940991730104224,0.4844693617550748,"Notes:
 [1] Standard Errors assume that the covariance matrix of the errors is correctly specified."
+2026-12-30,const,-55.46651741287773,4.0008566399245085e-05,-77.56189686596804,-33.371137959787426,0.8993021261848206,178.61392542118568,1.9818154393407028e-11,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 4.41e+05. This might indicate that there are
+strong multicollinearity or other numerical problems."
+2026-12-30,value_fred_FGLIRIA027N,0.002990265051630031,1.9818154393406618e-11,0.002523542569482619,0.003456987533777443,0.8993021261848206,178.61392542118568,1.9818154393407028e-11,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 4.41e+05. This might indicate that there are
+strong multicollinearity or other numerical problems."
+2026-12-30_detrended,const,8.811007479181399e-13,0.9999999999975353,-0.5876067567486213,0.5876067567503834,0.009832511584748072,0.19860299797329964,0.6606375013504724,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.6e+03. This might indicate that there are
+strong multicollinearity or other numerical problems."
+2026-12-30_detrended,value_fred_FGLIRIA027N_detrended,7.828499316892747e-05,0.6606375013504788,-0.00028814609470614655,0.00044471608104400143,0.009832511584748072,0.19860299797329964,0.6606375013504724,"Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.6e+03. This might indicate that there are
+strong multicollinearity or other numerical problems."
